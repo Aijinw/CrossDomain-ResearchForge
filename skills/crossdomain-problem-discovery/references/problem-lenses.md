@@ -1,18 +1,29 @@
 # Problem lenses
 
-Use lenses as prompts to uncover different structural problems. Invent new lenses when needed.
+Use only lenses that expose a meaningful alternative explanation or search direction.
 
 | Lens | Questions |
 | --- | --- |
-| Information | What is missing, ambiguous, duplicated, stale, inaccessible or distorted? |
-| Decision | What action is chosen, on which evidence, under what uncertainty? |
-| Control | What state changes, what feedback exists, where can errors propagate or recover? |
-| Resource | Which costs dominate? Is verification or exploration worth its opportunity cost? |
-| Organization | Who has responsibility, information access, authority and accountability? |
-| Representation | What must be stored, compressed, composed, updated or retrieved? |
-| Adaptation | How does changing context invalidate prior assumptions or plans? |
-| Reliability | Which failures are detectable, reversible, correlated or catastrophic? |
+| Information | What is missing, duplicated, delayed, distorted or in conflict? Who can observe it? |
+| Decision | What choices must be made, when, using which observations and uncertainty? |
+| Control | What state is committed? What feedback detects and corrects error? |
+| Resources | What is scarce? What is the cost of extra work or a wrong decision? |
+| Organization | Which decisions need independence, shared information or escalation? |
+| Representation | How are knowledge, dependencies and provenance expressed or updated? |
+| Adaptation | What changes over time? What can be learned or reused safely? |
+| Reliability | How do failures propagate? What can be detected or recovered? |
 
-For each abstraction record structural correspondences and non-correspondences. The same task can admit different abstractions at different levels. For example, a RAG failure may be due to query formulation, misleading evidence, decision timing, or insufficient context; each implies a different search route. Do not conclude which cause dominates without diagnostics.
+## Example: multi-hop retrieval errors
 
-For tasks involving LLMs, distinguish capability limitations from information availability, tool contracts, orchestration, system policy, and data quality. Do not force a multi-agent solution merely because the human workflow involves multiple people.
+Observed failure might be an incorrect final answer after a targeted query. Competing explanations include a wrong anchor, correct anchor but failed retrieval, missing evidence after retrieval, or answer synthesis error. Inspect traces or paired-prefix replay before attributing the error to verification. Abstract as information acquisition after a provisional commitment; sequential decisions with imperfect observations; feedback control after a wrong state transition; or risk-sensitive allocation of verification effort. Each framing leads to different literature and practical mechanisms.
+
+## Problem card
+
+- Objective and unit of analysis:
+- Actual baseline and observed evidence:
+- Expected vs. observed behavior:
+- Rival causes and diagnostic that separates them:
+- Hard constraints (available information, resources, environment):
+- Structural abstractions (at least competing ones when appropriate):
+- Plain-language search questions:
+- What remains unknown:

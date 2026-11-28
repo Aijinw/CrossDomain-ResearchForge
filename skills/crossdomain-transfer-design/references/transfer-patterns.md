@@ -1,25 +1,30 @@
-# Transfer patterns
+# Transfer and system reconstruction patterns
 
-## Mechanism-to-implementation mapping
+| Pattern | Use |
+| --- | --- |
+| Direct reuse | Formal assumptions and runtime signals are compatible. |
+| Adaptation | Preserve the decision principle; replace unavailable observations with justified proxies. |
+| Local intervention | Replace a specific bottleneck without rebuilding the system. |
+| Composition | Combine complementary mechanisms; test conflicts and overhead. |
+| Structural transfer | Reorganize information flow, control, authority or feedback. |
+| Simplification | Remove human-specific handoffs or redundant model calls where safe. |
+| No transfer | Mechanism does not fit, adds cost without value, or is already adequately implemented. |
 
-| Source component | Target analogue | Availability | Adaptation |
-| --- | --- | --- | --- |
-| State | explicit system state or representation | runtime, offline, unavailable | required schema |
-| Observation | evidence, tool results, telemetry | decision-time availability | measurement/proxy |
-| Action | query, route, update, escalation | action interface | deterministic or model-based |
-| Rule | policy, scoring, constraint or procedure | inputs known? | algorithm/threshold |
-| Feedback | observation after action | timing/reliability | rollback, correction, learning |
-| Cost | time, compute, calls, risk | measurable? | budget and objective |
+## Workflow allocation checklist
 
-## Design modes
+For each necessary decision, write: purpose, inputs available then, output and consumer, decision owner, possible error, validation signal, correction action, cost. Ask whether another node already has the needed information; whether a single model call can make compatible judgments; whether independent checks are needed and have genuinely independent evidence; whether code can enforce structural constraints without semantic inference. Do not assume a smaller model is adequate without task-specific validation.
 
-- Direct reuse: existing formal rule is compatible; establish parameters and assumptions.
-- Adaptation: preserve the causal principle but substitute observables or decision procedure.
-- Composition: combine complementary rules only when each addresses a distinct failure and interactions are understood.
-- Inversion or simplification: remove source-specific bureaucracy or redundant steps; use deterministic automation where possible.
+A typed state transition or explicit evidence ID provides traceability, not semantic correctness. Conversely, an LLM judgment can be explicit and auditable if it has a defined contract and recorded evidence, even though its correctness remains uncertain. Design the two properties separately.
 
-Example (illustrative, not a novelty claim): in an iterative evidence search, consider expected reduction of decision risk per query cost. The original quantity may be unavailable; use a calibrated proxy and compare to fixed-budget and confidence-based stopping. If the proxy cannot predict useful evidence, reject the policy rather than adding an unexplained LLM judge.
+## Transfer blueprint
 
-## Deliverable
+- Source mechanism and evidence; target bottleneck and baseline.
+- Source→target mapping and broken assumptions.
+- Alternative designs, including the minimal intervention/no-change baseline.
+- Selected state, required observations, actions, transition rules and interfaces.
+- Responsibility allocation; what is retained/replaced/merged/removed.
+- Failure handling, conflict resolution, rollback or safe stopping.
+- Added compute, latency, storage or human overhead; observability and security.
+- Predicted effect, failure boundary and discriminating test.
 
-Problem and baseline; mechanism evidence; mapping and invalid assumptions; changed components; state and interfaces; executable rule or workflow; error/recovery; costs; alternative designs; predictions and falsification; open parameters and required resources.
+For system-wide redesign add a before/after information-flow and dependency map. Keep only fields useful to the requested deliverable.

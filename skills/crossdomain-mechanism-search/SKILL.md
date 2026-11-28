@@ -1,18 +1,26 @@
 ---
 name: crossdomain-mechanism-search
-description: Use for cross-domain literature and real-world practice discovery, terminology expansion, deep mechanism mining, source tracing, and evidence-based comparison of candidate mechanisms.
+description: Broad and deep cross-disciplinary exploration of theories, documented enterprises and institutions, and natural mechanisms; discover unfamiliar terminology, inspect sources and extract operational mechanisms.
 ---
 
-# Cross-domain mechanism search
+# Discover mechanisms beyond the target field
 
-Read [search playbook](references/search-playbook.md) for focused or deep research. Start from operational problem abstractions and constraints; derive provisional ones if necessary. Do not assume the best domain or mechanism in advance.
+Start with the objective and structural problem, not a favored theory. Search target-domain work in parallel to understand what is already known. Read [search playbook](references/search-playbook.md) for focused/deep tasks.
 
-Build independent search branches: target-domain prior art, other computing disciplines, formal sciences, natural/cognitive sciences, social/institutional sciences, and documented industrial/engineering practice. Select relevant branches and add newly discovered ones; no fixed discipline list is exhaustive. Generate structural, functional, domain-native and historical queries. Use available search/reading tools; never imply access to an unavailable database.
+## Three exploration routes
 
-Search widely to discover vocabulary, competing schools and useful sources. Then pursue promising branches by reading substantive sources, following references, searching mechanism names, alternate terminology, implementations and failures. Alternate breadth and depth rather than filling quotas. For deep work, actively seek at least one additional expansion after initial screening unless constraints prevent it; report coverage and stopping reasons.
+- **Theory:** mathematics, statistics, economics, management, political and social science, information science, engineering and other relevant disciplines. Trace theoretical development, formal assumptions, alternative models and applications.
+- **Practice:** real companies, public institutions, professional organizations and mature engineering systems. Investigate actual process documentation, standards, manuals, architecture, operating rules and failure reports; distinguish documented use from recommendations, marketing and inference.
+- **Nature:** cognitive, biological, ecological, physical or other natural systems. Inspect mechanisms and empirical evidence at the relevant level; avoid analogy without causal or operational correspondence.
 
-Record evidence: source identity/date/link, exact relevant section or locatable passage when available, source type, inspection status, claim and limitations. Snippets are leads, not full-text verification. For enterprise practice distinguish documented actual use from vendor marketing or inferred implementation.
+These are starting routes, not fixed boundaries. Choose relevant ones, including other computing fields; discover additional domains through the results. Do not force all routes into every task.
 
-Extract mechanisms: source problem, actors/state, inputs and observations, decision rule, state transition, feedback, assumptions, resources, evidence of outcomes, failure cases, competing mechanism. A named concept alone is not a mechanism. Map structurally to the target problem and record gaps. Seek contradictions and target-domain equivalents early.
+## Search loop
 
-Return a search coverage map, evidence-linked candidate comparison, detailed cards for strongest mechanisms, rejected leads and follow-up gaps. Rank by structural fit, evidence quality and expected usefulness rather than novelty of source discipline. Keep provisional ideas clearly marked. If search unavailable, return a search plan and unverified leads, not a fabricated literature review.
+1. Generate functional, structural and domain-native questions. Search different vocabulary families and source types. For practice, search by task and workflow rather than only company name.
+2. Screen results for actual relevance, not surface similarity. Harvest unfamiliar terms, competing schools, citations and process names. Expand and trace them; deep discovery should go beyond initial model-known terms unless tools or budget prevent it.
+3. Read substantive primary sources, official documentation, implementations or credible empirical studies. Follow references and search counterexamples, operating conditions and failed applications. Alternate expansion and depth until the important questions are supported or the budget is exhausted.
+4. Extract the operating mechanism: original objective, observations, decision rules, action sequence, state transition, feedback, assumptions, cost, outcomes and failure cases. For complete workflows, also map roles, information handoffs, decision rights and exceptions.
+5. Compare candidates by structural fit and evidence quality; search for target-domain equivalents and record rejected leads. Do not elevate an obscure concept solely because it is unfamiliar.
+
+Deliver an evidence-linked comparison and detailed mechanism cards for promising leads; include search coverage, new terms discovered, unresolved source access and stopping reason. When external research cannot be done, provide a search plan and explicitly unverified leads. Do not turn search snippets into verified findings or invent enterprise practices.

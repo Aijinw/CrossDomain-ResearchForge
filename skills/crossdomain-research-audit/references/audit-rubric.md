@@ -1,19 +1,17 @@
-# Audit rubric
+# Review and falsification guide
 
-## Mechanism-level comparison
+This is a research method, not a benchmark or performance claim.
 
-For each close work: verified link and inspection status; target setting; state and inputs; observable information; decision rule; intervention timing; outputs; resources; evaluation; equivalence or meaningful difference. A renamed mechanism is not a contribution. A meaningful adaptation may have value if a changed assumption or demonstrated effect matters.
+| Dimension | Review question |
+| --- | --- |
+| Evidence | What did the primary source actually establish? |
+| Structural correspondence | Do the same constraints and causal mechanism exist? |
+| Runtime feasibility | Are inputs available at the time a decision is made? |
+| Value | Does a simple baseline achieve the same benefit with less cost? |
+| Novelty | Is there mechanism-equivalent target work, regardless of terminology? |
+| Failure boundaries | Which plausible cases contradict the proposed design? |
+| Testability | What result would lead us to reject the hypothesis? |
 
-## Gates
+For each dimension use supported, partial, contradicted or unresolved, with reasons; avoid false precision from arbitrary scores. Compare nearest work in a compact mechanism-level matrix. For experiments define cases, interventions, control, comparable budgets, metrics, confounders and expected negative results. Where no ground truth exists, propose a transparent annotation protocol, paired comparison or clearly bounded proxy; do not present the proxy as true accuracy.
 
-- Evidence: sources directly support claims; unavailable information labeled.
-- Fit: source conditions and target constraints are aligned or adapted.
-- Feasibility: required information and action interfaces available; cost credible.
-- Differentiation: closest alternative compared at mechanism level, if novelty is sought.
-- Testability: predicted effect and a cheaper discriminating experiment defined.
-
-Use pass / revise / unresolved / reject with reasons. Do not aggregate subjective scores into pseudo-precise rankings. For engineering, differentiation is not a mandatory gate. For research, unresolved novelty remains unresolved.
-
-## Minimal validation template
-
-Claim; mechanism; expected positive and negative conditions; baseline; data and selection; resource/access parity; metric; failure criterion; confounders; ablations; oracle definition if used; implementation effort; actual execution status. Record sampling and report variability if measured.
+Stop when a decision is supported, or disclose the specific missing evidence. Do not require experiments for a simple documentation task. Do not equate a plausible workflow with a validated method.

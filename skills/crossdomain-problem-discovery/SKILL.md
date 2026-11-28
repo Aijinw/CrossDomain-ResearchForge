@@ -1,18 +1,16 @@
 ---
 name: crossdomain-problem-discovery
-description: Use to map research fields, understand real-world tasks or system workflows, diagnose technical failures, and construct problem abstractions for cross-domain mechanism discovery.
+description: Discover meaningful computing research problems, diagnose system failures, and abstract tasks beyond current AI architectures for cross-disciplinary exploration.
 ---
 
-# Problem discovery
+# Problem discovery and abstraction
 
-Select the path matching the request: field, system failure, or task/workflow. Do not invent evidence of failures. Read [problem lenses](references/problem-lenses.md) when exploring unfamiliar or complex problems.
+Do not confuse an implementation, a module or a symptom with the underlying problem. For a field, map historical development, representative methods, datasets and evaluation settings; inspect primary work and recent developments when possible. Look for repeated limitations, cost/quality trade-offs, mismatched assumptions and unresolved tasks. Distinguish measured failures from author conjectures and your own hypotheses. Prioritize by impact, supporting evidence and tractability; preserve counterevidence.
 
-For a field: identify task settings, historical changes, representative method families, benchmarks, conflicting results and practical limitations. Search different terminology and source families; distinguish observed limitations, author speculation, and gaps in your own coverage. Prefer issues tied to reproducible failures or explicit tradeoffs.
+For a concrete system, reconstruct inputs, expected outcome, observed behavior, state, dependencies, constraints and costs from supplied artifacts. Locate where failures emerge and propagate; propose rival causal explanations and cheap diagnostics. Do not assume the most salient module is the root cause.
 
-For a system: trace input, state, decisions, information access, output, feedback and costs. Compare observed versus expected behavior. Use provided artifacts and identify multiple plausible causes. Propose diagnostics that distinguish causes; avoid treating all failures as model incapability.
+For system rethinking, describe the objective as if the current architecture did not exist. Identify real work units, information required, decisions, authority, feedback, exceptions and termination. Distinguish task-essential work from artifacts of the current implementation or human organization. Identify what must stay fixed and what is negotiable.
 
-For a workflow: reconstruct how people or existing systems accomplish the task end-to-end. Identify work items, handoffs, responsibility, information rights, decision authority, exceptions, verification and accountability. Separate task-essential stages from constraints specific to humans or existing institutions. Compare deterministic components, LLM components and human oversight.
+Use multiple problem lenses (see [problem lenses](references/problem-lenses.md)): information, uncertainty/decision, control, resource allocation, organization, representation, adaptation and reliability. Express promising abstractions in plain language without target jargon; retain required runtime observability and resource constraints. Generate competing structural search questions. Do not choose external mechanisms before understanding the task.
 
-Build several alternative abstractions, e.g. sequential information acquisition, uncertain inference, resource allocation, process control, representation, coordination or learning. Preserve what is observable, what is hidden, when decisions occur, and what errors cost. Generate search formulations using functional descriptions, not only AI terms. Choose abstractions by structural correspondence, not superficial similarity.
-
-Deliver prioritized problem cards: objective, baseline, evidence, observed or hypothesized failure, competing explanations, diagnostic, constraints, candidate abstractions, search questions and unresolved gaps. For broad tasks retain multiple candidates and explain selection. Do not assume the user needs an original algorithm if the goal is engineering.
+Output a concise problem map or problem card: objective, evidence, baseline, failure hypotheses, essential constraints, multiple abstractions, search questions and unresolved information. Mark unobserved failures as hypotheses; do not fabricate field coverage.

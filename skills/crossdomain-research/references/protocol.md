@@ -1,30 +1,31 @@
-# Research protocol
+# Adaptive research protocol
 
-## Adaptive depth and state
+## Choose the deliverable
 
-Maintain a session-local ledger: objective, task route, depth/budget, problem candidates, explored and pending search branches, evidence IDs, mechanism IDs, rejected options, open gaps and current decision. Persist to project files only when requested or appropriate to the working environment. Reuse evidence across iterations.
-
-| Mode | Emphasis | Example stopping criterion |
+| Starting point | Output | Next decision |
 | --- | --- | --- |
-| Quick | orient, identify leads and uncertainties | actionable next step or brief answer |
-| Focused | a few rival mechanisms with original sources when accessible | leading options compared on decision rules and feasibility |
-| Deep | independent search branches, source tracing, competing mechanisms and target prior art | no material new mechanism in successive expansion rounds, or budget exhausted |
+| Field | Evidence-backed problem map | Which problem merits research? |
+| Failure | Competing causes and diagnostics | What is actually broken? |
+| Bottleneck | Mechanism comparison and candidate intervention | What should change? |
+| Task/system | Alternative workflow blueprints | How should work be organized? |
+| Idea | Closest work and falsification plan | Keep, refine, reject or reuse? |
 
-These are depth heuristics, not source quotas. Do not force irrelevant domains or treat search volume as quality. In deep mode, a single search round is insufficient unless access or task limits prevent expansion; disclose why.
+## Depth and stopping
 
-## Phase gates
+Quick: state assumptions, map initial directions, identify what remains unverified. Focused: investigate competing mechanisms through inspected evidence and produce an operational design. Deep: perform repeated broad/deep cycles, expand vocabulary from documents, explore different source families and investigate alternatives. Choose depth according to objective and budget, not fixed counts of papers or disciplines.
 
-- Problem: meaningful task, preserved constraints, observed failures separated from hypotheses.
-- Search: coverage record, source trail, nontrivial mechanisms and counterevidence; missing evidence explicitly marked.
-- Transfer: concrete state and decision changes, observables, applicability, cost, baseline.
-- Audit: closest-work comparison for novelty claims; discriminating validation for benefit claims.
+For deep discovery, do not conclude immediately after first results. Ask what terminology, neighboring disciplines, counterexamples, or implementation details the first round revealed. Investigate those leads unless constrained. Stop when the important decisions have supporting evidence and further branches offer little new information, or when budget/access runs out. Record which condition applies.
 
-A gate may pass, return to a prior phase, or finish provisionally with gaps. Do not require a new idea if existing methods suffice. If a task is solely exploratory, do not force transfer or experimental design.
+## Keep a compact ledger
 
-## Evidence chain
+- Problem: objective, baseline, observed failure, hard constraints, open causal hypotheses.
+- Search branch: source domain, structural question, queries, newly discovered terms, inspection status, next leads.
+- Evidence: title/organization, date, URL or identifier, relevant section, supported claim, source type, limitations.
+- Candidate: mechanism, mapping, missing assumptions, competing alternatives, keep/refine/reject decision.
+- Deliverable: selected change, interfaces, costs, evidence, uncertainties, validation or next step.
 
-Use IDs as needed: P (problem), E (evidence), M (mechanism), D (design), V (validation). Each promoted design should trace to its problem and mechanism; each mechanism should trace to inspectable evidence or be explicitly marked hypothetical. A short report can use inline links instead of IDs.
+Adapt this structure; do not force every field into the final response. If tools permit, save only useful intermediate artifacts in the user's workspace. No invented execution, citations or unsupported novelty. No claim of comprehensive search merely because a fixed quota was reached.
 
-## Report contract
+## Review before delivery
 
-Lead with findings and decisions. Include relevant scope, baseline, mechanism comparison, source links, actionable design, risks, rejected alternatives and next steps. Clearly separate facts, source claims, interpretations, hypotheses and actual measured results.
+Can a reader see why the selected problem matters, how external mechanisms were discovered, what they do, how the target differs and what the resulting change actually is? Can the proposal be wrong? Is it better than doing nothing or a simpler method? If not, return to the appropriate stage or report the limitation.

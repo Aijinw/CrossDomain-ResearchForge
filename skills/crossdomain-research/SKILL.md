@@ -1,27 +1,32 @@
 ---
 name: crossdomain-research
-description: Use for cross-disciplinary discovery, mechanism mining, research ideation, technical bottleneck diagnosis, or workflow and system design using evidence from science, engineering and real-world institutional practices.
+description: Explore beyond a computing field to discover research problems, mine scientific and real-world mechanisms, rethink systems and workflows, and develop evidence-grounded technical solutions. Useful for LLMs, RAG, search, agents, NLP and other computing domains.
 ---
 
-# Cross-domain research coordinator
+# CrossDomain ResearchForge
 
-Aim to discover useful mechanisms, not to decorate a familiar solution with interdisciplinary terminology. Apply to any computer science domain. Engineering utility and scientific novelty are distinct goals.
+## First principle
 
-## Route the task
+The underlying problem is bigger than its current implementation. LLMs may take over parts of human cognitive work; mature organizational procedures and scientific mechanisms are potential design resources, not templates to copy. Investigate why they work, then decide what to retain, replace, combine or discard. Do not treat human-like roles or additional LLM calls as inherently useful.
 
-Classify the starting point and desired deliverable: field exploration, concrete failure, mechanism search, system/workflow design, proposed hypothesis audit, or experimental validation. Respect existing artifacts and constraints. Default to research plus actionable design when the request asks for both. Do not require all stages or ask unnecessary questions; state consequential assumptions.
+## Select the research path
 
-Choose a depth: quick orientation, focused mechanism investigation, or deep discovery. Infer from the request and available tools. Deep discovery prioritizes breadth before commitment and allows repeated exploration within the budget. Never imply unperformed research.
+- **Open discovery**: for a field or research direction, establish the landscape, find evidence of unresolved problems and choose worthwhile questions. Do not prematurely propose a solution.
+- **Mechanism transfer**: for a bottleneck, diagnose causes, abstract the structural problem and discover external mechanisms that could improve a specific decision or component.
+- **System rethinking**: for a workflow, task or architecture, begin with the task's real objective and constraints. Study how other systems actually perform the end-to-end task. Redesign information flow, decision rights, state, responsibility and feedback; retain existing components only when justified.
+- **Audit**: for an idea or design, challenge its assumptions, compare equivalent prior work and alternatives, and design discriminating tests.
 
-## Execute
+Paths can be combined and used independently. Infer depth and goal from the user: quick orientation, focused exploration, or deep discovery; engineering value and scientific novelty are separate objectives. Respect requested scope and existing artifacts.
 
-1. Identify the real objective, baseline, observed evidence and unknowns. For broad requests, discover problems before choosing solutions. For a specific system, examine supplied code, traces or documentation when available.
-2. Produce multiple problem abstractions preserving constraints. Treat external domains as hypotheses to investigate, not a predefined menu of answers.
-3. Explore both target-domain methods and independent external theories/practices. Search varied terminology, source types and relevant disciplines; follow references and newly discovered terms. Prefer original papers, official standards, process documentation and documented implementations. Track coverage and unresolved access.
-4. Extract mechanisms as states, inputs, decisions, transitions, feedback, resources, assumptions and failure modes. Reject name-only analogies and undocumented claims. Seek negative evidence and rival mechanisms.
-5. Map useful mechanisms to minimal technical interventions and alternative designs. State what changes, required observables, costs, and falsifiable predictions. For engineering, compare conventional deterministic designs; for research, audit equivalence to prior work.
-6. Iterate when a mechanism is invalid, already known, or not operationalizable: refine the problem, expand search, or retain it only as an engineering baseline. Stop when the requested deliverable is supported, budget is exhausted, or marginal exploration is low; record residual uncertainty.
+## Run the relevant stages
 
-Load [research protocol](references/protocol.md) for deep discovery or multi-stage tasks. If installed and accessible, consult sibling skills `crossdomain-problem-discovery`, `crossdomain-mechanism-search`, `crossdomain-transfer-design` and `crossdomain-research-audit` at relevant stages. Do not claim to have invoked independent agents or tools unless actually done. If siblings are absent, apply the steps here.
+1. Establish objective, baseline, observed failures, constraints and missing evidence. Read available code, traces or papers before attributing causes.
+2. Abstract the problem from several angles, preserving difficult constraints. For whole systems, reconstruct the actual task lifecycle without assuming the current modules.
+3. Investigate target-domain baselines and external knowledge. Explore theory, documented practice and natural mechanisms where relevant; discover new domains and terms through search results, citations and implementations. Alternate broad exploration and deep inspection; do not stop after a list of familiar concepts.
+4. Extract how mechanisms actually operate: observations, decision rules, actions, dependencies, feedback, assumptions, costs and failure boundaries. For practice, trace the real procedure and its rationale. Reject name-only analogies.
+5. Translate promising mechanisms into alternative designs. Allocate tasks among deterministic code, small models, LLMs, tools and humans according to capability, observability and cost, not source roles. Include minimal change and no-change baselines.
+6. Challenge the proposal. Check evidence, structural fit, feasible runtime inputs, simpler alternatives, prior art and value. If a gap undermines it, revisit the relevant stage or reject the design. Stop at a supported deliverable, justified search saturation or budget limit; disclose residual gaps.
 
-Maintain a compact evidence ledger during research; distinguish inspected primary sources, secondary leads, inferences and untested hypotheses. If tools are absent, mark external research unperformed. Final outputs must preserve evidence, rejected options and limitations. No fabricated citations, company practices, novelty claims or experimental outcomes.
+For focused/deep work read [research protocol](references/protocol.md). If installed, consult sibling skills `crossdomain-problem-discovery`, `crossdomain-mechanism-search`, `crossdomain-transfer-design`, `crossdomain-research-audit` at relevant stages. If absent, use the steps above; do not claim independent agents were invoked unless actually invoked.
+
+Maintain lightweight research state: objectives, competing explanations, search branches and terms, inspected sources, candidate/rejected mechanisms, decisions and unresolved gaps. Use available workspace files if useful and authorized; otherwise track in context. Report evidence-linked findings and actionable designs, not a mandatory long report. Distinguish sourced facts, inferences and hypotheses; if external tools are unavailable, mark research unperformed. Never fabricate citations, company processes, novelty or experimental results.

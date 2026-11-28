@@ -1,16 +1,16 @@
 ---
 name: crossdomain-research-audit
-description: Use to audit cross-domain ideas against equivalent prior art, assess engineering value and scientific contribution, and design falsifiable diagnostics, baselines and experiments.
+description: Challenge cross-domain research ideas and system designs, check evidence and mechanism-level prior work, compare simpler alternatives, and design falsifiable tests.
 ---
 
-# Research and engineering audit
+# Challenge, do not merely confirm
 
-Read [audit rubric](references/audit-rubric.md) for substantial comparisons. State the exact claim and intended use (engineering utility, scientific novelty, or both). Do not equate a new source discipline, term, or implementation wrapper with a new mechanism.
+Read [audit rubric](references/audit-rubric.md) for deeper review. State the proposed claim and distinguish engineering utility from scientific novelty. Treat a cross-domain origin as neither proof of correctness nor proof of novelty.
 
-Search both target and source domains using mechanism synonyms, operational rules, problem settings, predecessor methods and implementations. Trace references where possible. Compare closest work by information observed, state, decision rule, intervention timing, constraints, outputs and evaluation. Verify actual content, distinguish inspected papers from leads, and document coverage. Classify overlap as equivalent, partial, different, or unresolved with reasons. Absence of results is not proof of novelty.
+1. Verify that the source mechanism is actually supported by inspected evidence. Distinguish observed practice, prescription, analogy and inference. Identify missing assumptions.
+2. Stress-test the structural mapping. Ask what happens if source-specific human constraints, incentives, observability or feedback do not hold in the target. Check required runtime data, dependency conflicts and error propagation.
+3. Search prior art by operational mechanism, synonyms and adjacent tasks rather than titles. Compare objectives, observations, decision rule, state, timing, failure handling and evaluation. Mark incomplete coverage; absence of search results cannot establish originality.
+4. Compare with the existing system, a simpler intervention and a no-change baseline. Consider extra LLM calls, latency, resources, maintainability, safety and reliability. For engineering, existing effective mechanisms can be adopted even without novelty.
+5. Propose the smallest diagnostic that distinguishes rival explanations. Set falsifiable hypotheses, representative cases, matched budgets, controls, measurements and failure criteria. Use controlled component comparisons before broad benchmarks where appropriate; never imply unrun experiments were executed.
 
-Red-team the design: structural mismatch, unavailable runtime information, cheaper equivalent, confounders, negative effects, scale and resource costs. For engineering, compare existing reliable patterns, implementation burden, observability and operational risks. For research, specify the contribution beyond nearest methods and what evidence would disprove it. Reject or downgrade weak claims; feed unresolved issues back to search or design.
-
-Design a minimal discriminating test before full benchmarks: representative failures, competing causes, simple baselines, identical input access and comparable budgets, metrics and predefined failure criteria. Add oracle analysis only to separate diagnosable headroom; explicitly define oracle access, annotation and leakage controls. Plan ablations and negative regimes if justified. Record runtime, calls and token costs for LLM systems when relevant. Distinguish planned vs run experiments and measured vs hypothesized outcomes.
-
-Deliver closest-work table, strongest objection, engineering or novelty assessment, go/revise/stop recommendation, validation plan and residual uncertainty. Never invent citations or empirical results.
+Return a decision (retain, refine, reuse as baseline, reject, or unresolved), strongest objections, evidence, uncertainties and targeted next steps. If major assumptions fail, send the design back to problem discovery or mechanism search rather than defending it. Avoid invented citations, novelty claims and measured improvements.

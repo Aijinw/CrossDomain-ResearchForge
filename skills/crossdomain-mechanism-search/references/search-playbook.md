@@ -1,44 +1,39 @@
-# Search and mechanism mining playbook
+# Search playbook: theory, practice and nature
 
-## Source discovery
+## 1. Discover vocabulary, not just results
 
-Select sources based on the problem. Examples are routes, not tools guaranteed available:
+Start from several problem abstractions. Search both target terminology and plain-language structural descriptions. Extract new terms from abstracts, headings, taxonomies, references and process documents. Use these terms to explore neighboring disciplines and earlier names. Search by mechanism and failure mode, not just by target application. For deep work document at least one substantive vocabulary expansion or explain why it was not possible.
 
-| Route | Potential sources |
-| --- | --- |
-| Target & adjacent computing | ACL Anthology, OpenReview, ACM DL, IEEE Xplore, arXiv, DBLP, GitHub, technical reports |
-| Cross-disciplinary scholarship | Google Scholar, Semantic Scholar, OpenAlex, Crossref, discipline-specific journals and textbooks |
-| Natural and health sciences | PubMed, review papers, primary experimental studies, public clinical guidelines |
-| Social sciences and economics | working papers, journals, academic books, government research |
-| Institutional practice | official manuals, decision procedures, standards, regulation, audit and investigation reports |
-| Industrial practice | engineering blogs, architecture docs, process guides, open source implementations, incident postmortems |
+Illustrative query transformations (not executed searches): `agentic search termination` → `when to acquire more information under uncertainty` → `value of sample information`, `sequential decision`, `information foraging` → application, assumptions, computational approximation and failure queries. For workflow: `LLM verification pipeline` → `evidence handoff and exception escalation` → `organizational information processing`, `exception management`, `case management`, then read documented workflows.
 
-Use official documentation or original publications when possible. Secondary reviews help locate sources, but cannot establish unseen details. Check publication dates, source credibility, provenance, conflicts and retractions when relevant.
+## 2. Match source channels to the question
 
-## Search expansion
+| Route | Discovery and evidence sources | Questions to pursue |
+| --- | --- | --- |
+| Theory | Scholarly indexes, primary papers, textbooks, surveys, mathematical treatments | What is the formal model? What assumptions and competing approaches exist? |
+| Practice | Public corporate engineering blogs, official procedure manuals, government and professional standards, architecture docs, incident reviews, open-source code | What is actually implemented? Why? Who makes decisions with what information? How are exceptions handled? |
+| Nature | Peer-reviewed experimental studies, reviews, scientific databases, established textbooks | What evidence supports the mechanism? Which levels of abstraction are justified? |
+| Target field | Papers, benchmarks, repositories, documentation, empirical diagnostics | What equivalent mechanisms or simpler baselines already exist? |
 
-For each active problem formulation generate query families:
+Use available tools only. An index or search snippet identifies leads; it is not a substitute for reading a source. A standard describes what is prescribed, not proof an organization follows it. A company blog may be selective. Record scope, source type, publication date, link and locatable evidence; avoid extrapolating undocumented internal processes.
 
-- Target technique + failure condition; search established methods and simpler baselines.
-- Plain structural problem, without target jargon (e.g. costly sequential evidence acquisition under uncertainty).
-- Domain-native terminology discovered in abstracts, bibliographies, glossaries and documentation.
-- Mechanism name + algorithm/protocol/model/implementation/assumptions.
-- Mechanism name + limitations/failure/critique/comparison/negative results.
-- Source mechanism + target-domain synonyms to identify equivalent prior art.
+## 3. Expand and deepen adaptively
 
-Follow references backward and subsequent citing work forward when accessible. Follow organizational process docs to supporting standards and actual case studies. Cross-check multiple independent sources for contested claims. Branch when a new term, rival mechanism or overlooked discipline materially changes the search. Do not count mirrored publications as independent evidence.
+Maintain a frontier of questions, terms and sources, with statuses open, inspected, inaccessible, rejected or promising. Branch when a new term reveals a different mechanism or assumption. Deepen when a source contains a promising operational rule. Seek competing mechanisms and negative results deliberately; discard duplicative or structurally mismatched branches. Stop at a justified coverage boundary or budget, not an arbitrary paper count.
 
-## Coverage ledger
+For whole-system design, compare complete documented procedures across relevant institutions. Trace goal → intake → information acquisition → interpretation → decision → action → feedback → exceptions. Distinguish the procedural objective from the human roles that enact it. Identify where organizational incentives, regulation, privacy or other constraints are specific to that setting.
 
-Record branch, query or discovery route, tool/source, date, inspected items, leads, exclusions, new terminology, status and gaps. Mark searched / inspected / blocked / unsearched. Do not imply exhaustive coverage. Stop at task satisfaction, low marginal discovery, or budget/tool limits; preserve unresolved high-value paths.
+## 4. Mechanism card
 
-## Mechanism card
+- Name / source domain / source evidence (link and section; inspected or lead):
+- Original problem and objective:
+- Actual observations and state:
+- Decision rule, actions, transitions and feedback:
+- For workflow: actors, interfaces, authority, information handoffs and exceptions:
+- Evidence of effectiveness and evidence limitations:
+- Assumptions, costs, failure modes, alternatives:
+- Structural mapping to target problem; mismatches:
+- Known target-domain equivalents (verified or pending):
+- Keep, investigate further or reject; reason:
 
-- M-ID and evidence links (with section, page or locatable passage if available).
-- Original task, context and objective.
-- States/actors, observations, actions, triggering conditions and decision rule.
-- Transition, feedback, termination and failure handling.
-- Preconditions, cost, evidence of effectiveness and limitations.
-- Rival mechanism, counterexamples and known target-field uses.
-- Target structural fit, non-correspondences, missing observables, potential benefit/cost.
-- Disposition: investigate, transfer, conventional baseline, rejected, or unresolved; rationale.
+A card may be incomplete if sources are inaccessible. Mark the gap rather than inferring the missing mechanism as fact.

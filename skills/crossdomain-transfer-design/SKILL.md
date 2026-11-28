@@ -1,16 +1,20 @@
 ---
 name: crossdomain-transfer-design
-description: Use to translate external mechanisms or documented real-world workflows into concrete algorithms, data structures, interfaces, control policies, or system designs.
+description: Translate cross-disciplinary mechanisms into algorithms or redesign entire computing workflows using explicit information flow, decisions, state, implementation choices and constraints.
 ---
 
-# Mechanism transfer design
+# Transfer mechanisms; rethink systems
 
-Read [transfer patterns](references/transfer-patterns.md) for complex designs. Start from the target problem, baseline and evidence-backed mechanism cards. Treat source mechanisms as candidates, not mandatory solutions.
+Start with evidence-linked source mechanisms and target objectives. If source details are unverified, treat the design as a conditional hypothesis. Read [transfer patterns](references/transfer-patterns.md) for detailed design.
 
-Map source to target states, observations, actions, objectives, constraints, costs, feedback and termination. Identify assumptions that transfer, fail, or require adaptation. Human incentives, institutional restrictions or biological costs may not apply; compute, tokens, context limits, reliability and data permissions may dominate instead.
+## Mechanism transfer
 
-Explore alternatives: direct reuse, abstraction/adaptation, selective component replacement, combinations of complementary mechanisms, or no change. Prefer the smallest intervention that addresses the causal bottleneck. Do not add modules or agents solely to mirror a source practice. Compare non-LLM and simpler alternatives.
+Map source and target observations, states, actions, dependencies, objectives, feedback and constraints. Identify why the source mechanism works and what does not transfer. Consider direct reuse, adapted rules, representation changes, local replacement, combinations or no transfer. Compare a minimal change and a simpler baseline before adding complexity.
 
-For an algorithm specify input, required observables, state, decision rule or pseudocode, output, update, termination, error cases, estimated overhead and unknown parameters. For a workflow specify responsibilities, data contracts, visibility, control authority, transitions, exceptions, fallback and audit. Preserve provenance and link claims to source evidence. Explicitly check whether necessary information exists at decision time; avoid oracle leakage.
+## System rethinking
 
-Produce a concrete design delta relative to baseline, alternatives and rejection rationale, falsifiable predicted effects, failure regimes, tradeoffs and a minimal discriminating test. Mark illustrative scores/thresholds as tunable proposals, not results. If no candidate transfers, explain why and return to search or recommend the existing approach. Novelty requires a separate prior-art check.
+Reconstruct the task lifecycle from real objectives rather than current modules or human job titles. Compare documented source workflows and extract essential decision points, required information, handoffs, authority, failure handling and feedback. Remove stages that only address source-specific constraints; preserve legal, security, privacy and domain constraints where applicable. Compare at least genuinely different plausible architectures when useful, including the existing design.
+
+Allocate each responsibility by capability: deterministic logic for checkable invariants and state transitions; retrieval/data systems for stored evidence; small models for suitable bounded classification/scoring when validated; LLMs for semantic interpretation or open-ended reasoning; external tools or humans where capabilities or accountability require them. Avoid redundant judgments, hidden state, circular dependencies and loss of essential context. Verify each node can observe what it needs at execution time. Separate recording a decision explicitly from proving that the decision is correct.
+
+Specify concrete inputs, outputs, state, data structures, interfaces, decisions, transitions, invalidation/recovery, error boundaries, expected overhead and observability. Include pseudocode or diagrams only when useful. Explain exactly which original stages are retained, replaced, merged, removed or added, and why. State falsifiable expected benefits, limitations and alternatives. Do not claim improved performance or novelty without evidence.
